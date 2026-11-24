@@ -1,0 +1,4 @@
+*.zip
+.DS_Store
+__pycache__/
+_to_delete/

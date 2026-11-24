@@ -1,0 +1,7 @@
+{
+    // Lets VS Code find Majorie's evalkit (shared.py adds it at run time, VS Code can't see that)
+    "python.analysis.extraPaths": ["./evaluation_lead"],
+
+    // This project always uses the fpa-ai environment (other projects keep their own)
+    "python.defaultInterpreterPath": "${userHome}/miniconda3/envs/fpa-ai/bin/python"
+}

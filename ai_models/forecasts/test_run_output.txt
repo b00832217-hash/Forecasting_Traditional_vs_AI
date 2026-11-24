@@ -1,0 +1,114 @@
+W1122 19:12:19.769000 79941 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 7994.08it/s]
+chronos2 (zero_shot), NO2, test
+  chronos2 NO2: origin 2025-10-31 (1/122)
+  chronos2 NO2: origin 2025-12-30 (21/122)
+  chronos2 NO2: origin 2026-02-28 (41/122)
+  chronos2 NO2: origin 2026-04-29 (61/122)
+  chronos2 NO2: origin 2026-06-28 (81/122)
+  chronos2 NO2: origin 2026-08-27 (101/122)
+  chronos2 NO2: origin 2026-10-26 (121/122)
+chronos2 (zero_shot), PM2.5, test
+  chronos2 PM2.5: origin 2025-10-31 (1/122)
+  chronos2 PM2.5: origin 2025-12-30 (21/122)
+  chronos2 PM2.5: origin 2026-02-28 (41/122)
+  chronos2 PM2.5: origin 2026-04-29 (61/122)
+  chronos2 PM2.5: origin 2026-06-28 (81/122)
+  chronos2 PM2.5: origin 2026-08-27 (101/122)
+  chronos2 PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/chronos2_zero_shot_test.parquet
+python run_chronos.py --variant zero_shot --split test --final  414.11s user 93.75s system 219% cpu 3:51.11 total
+W1122 19:16:10.374000 79967 site-packages/torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 22754.39it/s]
+chronos2 (weather), NO2, test
+  chronos2 NO2: origin 2025-10-31 (1/122)
+  chronos2 NO2: origin 2025-12-30 (21/122)
+  chronos2 NO2: origin 2026-02-28 (41/122)
+  chronos2 NO2: origin 2026-04-29 (61/122)
+  chronos2 NO2: origin 2026-06-28 (81/122)
+  chronos2 NO2: origin 2026-08-27 (101/122)
+  chronos2 NO2: origin 2026-10-26 (121/122)
+chronos2 (weather), PM2.5, test
+  chronos2 PM2.5: origin 2025-10-31 (1/122)
+  chronos2 PM2.5: origin 2025-12-30 (21/122)
+  chronos2 PM2.5: origin 2026-02-28 (41/122)
+  chronos2 PM2.5: origin 2026-04-29 (61/122)
+  chronos2 PM2.5: origin 2026-06-28 (81/122)
+  chronos2 PM2.5: origin 2026-08-27 (101/122)
+  chronos2 PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/chronos2_weather_test.parquet
+python run_chronos.py --variant weather --split test --final  6368.69s user 1534.48s system 227% cpu 57:59.53 total
+t0gamma (zero_shot), NO2, test
+  t0gamma NO2: origin 2025-10-31 (1/122)
+  t0gamma NO2: origin 2025-12-30 (21/122)
+  t0gamma NO2: origin 2026-02-28 (41/122)
+  t0gamma NO2: origin 2026-04-29 (61/122)
+  t0gamma NO2: origin 2026-06-28 (81/122)
+  t0gamma NO2: origin 2026-08-27 (101/122)
+  t0gamma NO2: origin 2026-10-26 (121/122)
+t0gamma (zero_shot), PM2.5, test
+  t0gamma PM2.5: origin 2025-10-31 (1/122)
+  t0gamma PM2.5: origin 2025-12-30 (21/122)
+  t0gamma PM2.5: origin 2026-02-28 (41/122)
+  t0gamma PM2.5: origin 2026-04-29 (61/122)
+  t0gamma PM2.5: origin 2026-06-28 (81/122)
+  t0gamma PM2.5: origin 2026-08-27 (101/122)
+  t0gamma PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/t0gamma_zero_shot_test.parquet
+python run_t0gamma.py --variant zero_shot --split test --final  502.50s user 114.06s system 229% cpu 4:28.14 total
+t0gamma (weather), NO2, test
+  t0gamma NO2: origin 2025-10-31 (1/122)
+  t0gamma NO2: origin 2025-12-30 (21/122)
+  t0gamma NO2: origin 2026-02-28 (41/122)
+  t0gamma NO2: origin 2026-04-29 (61/122)
+  t0gamma NO2: origin 2026-06-28 (81/122)
+  t0gamma NO2: origin 2026-08-27 (101/122)
+  t0gamma NO2: origin 2026-10-26 (121/122)
+t0gamma (weather), PM2.5, test
+  t0gamma PM2.5: origin 2025-10-31 (1/122)
+  t0gamma PM2.5: origin 2025-12-30 (21/122)
+  t0gamma PM2.5: origin 2026-02-28 (41/122)
+  t0gamma PM2.5: origin 2026-04-29 (61/122)
+  t0gamma PM2.5: origin 2026-06-28 (81/122)
+  t0gamma PM2.5: origin 2026-08-27 (101/122)
+  t0gamma PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/t0gamma_weather_test.parquet
+python run_t0gamma.py --variant weather --split test --final  12214.63s user 3702.99s system 248% cpu 1:46:52.65 total
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1242.94it/s]
+timestral (zero_shot), NO2, test
+  timestral NO2: origin 2025-10-31 (1/122)
+  timestral NO2: origin 2025-12-30 (21/122)
+  timestral NO2: origin 2026-02-28 (41/122)
+  timestral NO2: origin 2026-04-29 (61/122)
+  timestral NO2: origin 2026-06-28 (81/122)
+  timestral NO2: origin 2026-08-27 (101/122)
+  timestral NO2: origin 2026-10-26 (121/122)
+timestral (zero_shot), PM2.5, test
+  timestral PM2.5: origin 2025-10-31 (1/122)
+  timestral PM2.5: origin 2025-12-30 (21/122)
+  timestral PM2.5: origin 2026-02-28 (41/122)
+  timestral PM2.5: origin 2026-04-29 (61/122)
+  timestral PM2.5: origin 2026-06-28 (81/122)
+  timestral PM2.5: origin 2026-08-27 (101/122)
+  timestral PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/timestral_zero_shot_test.parquet
+python run_timestral.py --variant zero_shot --split test --final  839.98s user 145.05s system 216% cpu 7:35.12 total
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 1287.98it/s]
+timestral (weather), NO2, test
+  timestral NO2: origin 2025-10-31 (1/122)
+  timestral NO2: origin 2025-12-30 (21/122)
+  timestral NO2: origin 2026-02-28 (41/122)
+  timestral NO2: origin 2026-04-29 (61/122)
+  timestral NO2: origin 2026-06-28 (81/122)
+  timestral NO2: origin 2026-08-27 (101/122)
+  timestral NO2: origin 2026-10-26 (121/122)
+timestral (weather), PM2.5, test
+  timestral PM2.5: origin 2025-10-31 (1/122)
+  timestral PM2.5: origin 2025-12-30 (21/122)
+  timestral PM2.5: origin 2026-02-28 (41/122)
+  timestral PM2.5: origin 2026-04-29 (61/122)
+  timestral PM2.5: origin 2026-06-28 (81/122)
+  timestral PM2.5: origin 2026-08-27 (101/122)
+  timestral PM2.5: origin 2026-10-26 (121/122)
+OK: 142,296 rows saved to /Users/alicebarthel/Desktop/FPA_AI/ai_models/forecasts/timestral_weather_test.parquet
+python run_timestral.py --variant weather --split test --final  27256.39s user 8212.36s system 238% cpu 4:07:49.99 total
