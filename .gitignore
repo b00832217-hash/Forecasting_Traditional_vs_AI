@@ -2,4 +2,4 @@
 .DS_Store
 __pycache__/
 _to_delete/
-.vscode/ # stop it from coming back
+.vscode/
