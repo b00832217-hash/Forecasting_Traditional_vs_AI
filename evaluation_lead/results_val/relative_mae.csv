@@ -1,0 +1,15 @@
+label,pollutant,horizon,rel_mae,skill_vs_seasonal_naive
+seasonal_naive,NO2,1,1.0,0.0
+seasonal_naive,NO2,2,1.0,0.0
+seasonal_naive,NO2,3,1.0,0.0
+seasonal_naive,NO2,4,1.0,0.0
+seasonal_naive,NO2,5,1.0,0.0
+seasonal_naive,NO2,6,1.0,0.0
+seasonal_naive,NO2,7,1.0,0.0
+seasonal_naive,PM2.5,1,1.0,0.0
+seasonal_naive,PM2.5,2,1.0,0.0
+seasonal_naive,PM2.5,3,1.0,0.0
+seasonal_naive,PM2.5,4,1.0,0.0
+seasonal_naive,PM2.5,5,1.0,0.0
+seasonal_naive,PM2.5,6,1.0,0.0
+seasonal_naive,PM2.5,7,1.0,0.0

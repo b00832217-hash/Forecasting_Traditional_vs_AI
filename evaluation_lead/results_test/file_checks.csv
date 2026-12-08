@@ -1,0 +1,9 @@
+file,label,rows,stations,origins,horizons,levels,negative_point_%,problems
+chronos2_weather_test.parquet,chronos2:weather,142296,84,122,1-7,19,0.0,0
+chronos2_zero_shot_test.parquet,chronos2:zero_shot,142296,84,122,1-7,19,0.0,0
+lightgbm_weather_test.parquet,lightgbm:weather,142296,84,122,1-7,19,0.0,0
+sarimax_test.parquet,sarimax:weather_fixed_params_bias_corrected,142296,84,122,1-7,19,0.06,0
+t0gamma_weather_test.parquet,t0gamma:weather,142296,84,122,1-7,19,0.0,0
+t0gamma_zero_shot_test.parquet,t0gamma:zero_shot,142296,84,122,1-7,19,0.0,0
+timestral_weather_test.parquet,timestral:weather,142296,84,122,1-7,21,0.0,0
+timestral_zero_shot_test.parquet,timestral:zero_shot,142296,84,122,1-7,21,0.0,0

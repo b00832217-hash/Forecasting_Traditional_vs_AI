@@ -1,0 +1,13 @@
+label,pollutant,horizon,rel_mae,skill_vs_seasonal_naive
+cams_mos,NO2,1,0.6694802621494514,0.33051973785054856
+cams_mos,NO2,2,0.6831216915142788,0.3168783084857212
+cams_mos,NO2,3,0.7826351025010816,0.2173648974989184
+cams_mos,PM2.5,1,0.4988509741363827,0.5011490258636173
+cams_mos,PM2.5,2,0.5530613272913205,0.4469386727086795
+cams_mos,PM2.5,3,0.6123174007736132,0.3876825992263868
+seasonal_naive,NO2,1,1.0,0.0
+seasonal_naive,NO2,2,1.0,0.0
+seasonal_naive,NO2,3,1.0,0.0
+seasonal_naive,PM2.5,1,1.0,0.0
+seasonal_naive,PM2.5,2,1.0,0.0
+seasonal_naive,PM2.5,3,1.0,0.0
