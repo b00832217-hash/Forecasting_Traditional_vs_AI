@@ -1,0 +1,30 @@
+{
+  "seconds": 1357.5036785000702,
+  "base_seconds": 1345.0476901000366,
+  "correction_seconds": 12.455988400033675,
+  "workers": 2,
+  "rows": 142296,
+  "origins": 122,
+  "fit_end": "2025-10-30",
+  "cpu": {
+    "NO2": {
+      "first_origin_cpu_seconds": 336.09375,
+      "later_origin_cpu_seconds": 1.45286673553719
+    },
+    "PM2.5": {
+      "first_origin_cpu_seconds": 213.328125,
+      "later_origin_cpu_seconds": 1.3521435950413223
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0"
+  },
+  "selected": {
+    "original_lbfgs": 151,
+    "constrained_lbfgs": 17
+  },
+  "initial_failures": 17
+}
